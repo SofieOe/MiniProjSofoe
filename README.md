@@ -1,1 +1,16 @@
 Mini project by Sofie Olsen
+
+Here is a video demonstration of the game:
+https://github.com/user-attachments/assets/110793ba-411d-447c-acde-24ed63348bc5
+
+The game is the "worse" version of resident evil 2. The main character bean is Leon Kennedy, the main character, and the white bean is Mr. X. The mr. X bean follows Leon bean when in sight, imitating the follow mechanic present in the Resident Evil game. 
+The main premise of the game is to not get caught while solving puzzles. Though in my worse version, there is no puzzles. The fixed camera feature of the old resident evil game is implemented in "worse" way, but with the key idea.
+
+The main parts of the game is:
+A building with three different kinds of lights (directional light, spot light, and point lights) 
+A player character
+An enemy character
+Three rooms
+Three fixed cameras which change depending on what room you enter
+A box in one room to simulate possible office tables etc.
+
