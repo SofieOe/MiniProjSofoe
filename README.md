@@ -20,3 +20,18 @@ The main premise of the game is to not get caught while solving puzzles. Though 
 - Three fixed cameras which change depending on what room you enter
 - A box in one room to simulate possible office tables etc.
 
+
+To run it you need unity 6000.4.2f, clone or download the project. You do not need a mouse, a simple computer keyboard with WASD keys is fine.
+
+
+## Scripts
+- CameraRegister
+- CameraSwitcher
+- CameraTrigger
+- CharacterManagement
+- EnemyLogic
+
+## Models and Prefabs
+- Resident Evil 2 Leon Kennedy Asset (only materials used) From sketchfab
+- YughuesFreeFlooringMaterials (Materials used for the floor and walls) from Unity assets
+- Starter Assets (General character movement) from Unity assets
