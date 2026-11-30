@@ -1,4 +1,4 @@
-Mini project by Sofie Olsen
+# Mini project by Sofie Olsen
 
 Here is a video demonstration of the game:
 ![Visual](https://github.com/user-attachments/assets/d3affa5d-7edf-49fe-838e-a93395bcc4ca)
