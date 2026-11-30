@@ -1,6 +1,6 @@
 # Mini project by Sofie Olsen
 
-<img width="2481" height="3508" alt="MiniProjSofoe-Dither_Boy" src="https://github.com/user-attachments/assets/bfa8613f-5a75-4f4f-ad37-3e2619794732" />
+<img width="620.25" height="877" alt="MiniProjSofoe-Dither_Boy" src="https://github.com/user-attachments/assets/bfa8613f-5a75-4f4f-ad37-3e2619794732" />
 
 
 
