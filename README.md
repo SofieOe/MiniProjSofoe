@@ -35,3 +35,9 @@ To run it you need unity 6000.4.2f, clone or download the project. You do not ne
 - Resident Evil 2 Leon Kennedy Asset (only materials used) From sketchfab
 - YughuesFreeFlooringMaterials (Materials used for the floor and walls) from Unity assets
 - Starter Assets (General character movement) from Unity assets
+
+
+
+# Time table
+
+<img width="407" height="224" alt="Screenshot 2026-11-30 at 17 16 23" src="https://github.com/user-attachments/assets/c98c3e3f-0ee2-457e-8827-7177fa0c5c06" />
