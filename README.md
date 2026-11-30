@@ -1,7 +1,10 @@
 Mini project by Sofie Olsen
 
 Here is a video demonstration of the game:
-![Visual](github.com/user-attachments/assets/110793ba-411d-447c-acde-24ed63348bc5)
+![Visual](https://github.com/user-attachments/assets/d3affa5d-7edf-49fe-838e-a93395bcc4ca)
+
+
+
 
 
 
